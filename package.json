@@ -13,7 +13,7 @@
     "./preview": "./src/preview-server.mjs"
   },
   "bin": {
-    "sprite-atlas": "./bin/sprite-atlas.mjs"
+    "sprite-atlas": "bin/sprite-atlas.mjs"
   },
   "scripts": {
     "test": "node test/run.mjs",
@@ -38,7 +38,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/AI-GrandFather/sprite-atlas-forge.git"
+    "url": "git+https://github.com/AI-GrandFather/sprite-atlas-forge.git"
   },
   "homepage": "https://github.com/AI-GrandFather/sprite-atlas-forge#readme",
   "bugs": {
