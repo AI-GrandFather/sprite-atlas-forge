@@ -1,0 +1,4 @@
+node_modules/
+demo-atlas/
+.DS_Store
+*.log

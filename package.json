@@ -1,0 +1,44 @@
+{
+  "name": "sprite-atlas-forge",
+  "version": "1.0.0",
+  "description": "Zero-dependency 2D game sprite sheet & texture atlas packer with pure-Node PNG codec, transparent auto-trimming, MaxRects bin-packing, multi-engine exporters (Unity, Godot 4, Phaser 3, PixiJS, CSS), and an interactive local Atlas & Animation Previewer.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs",
+    "./png": "./src/png.mjs",
+    "./maxrects": "./src/maxrects.mjs",
+    "./exporters": "./src/exporters.mjs",
+    "./packer": "./src/packer.mjs",
+    "./preview": "./src/preview-server.mjs"
+  },
+  "bin": {
+    "sprite-atlas": "./bin/sprite-atlas.mjs"
+  },
+  "scripts": {
+    "test": "node test/run.mjs",
+    "demo": "node bin/sprite-atlas.mjs demo"
+  },
+  "keywords": [
+    "sprite-sheet",
+    "texture-atlas",
+    "gamedev",
+    "2d-games",
+    "maxrects",
+    "png",
+    "unity",
+    "godot",
+    "phaser",
+    "pixijs"
+  ],
+  "author": "Mian Muhammad Athar <athar@atharbuilds.com> (https://atharbuilds.com)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AI-GrandFather/sprite-atlas-forge.git"
+  },
+  "homepage": "https://github.com/AI-GrandFather/sprite-atlas-forge#readme"
+}
