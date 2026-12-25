@@ -5,7 +5,7 @@ import { inspectPng } from "../src/png.mjs";
 import { packDirectory, generateDemoSprites } from "../src/packer.mjs";
 import { startPreviewServer } from "../src/preview-server.mjs";
 
-const VERSION = "1.0.0";
+const VERSION = "1.1.0";
 
 const HELP = `sprite-atlas-forge v${VERSION}
 Zero-dependency 2D game sprite sheet & texture atlas packer

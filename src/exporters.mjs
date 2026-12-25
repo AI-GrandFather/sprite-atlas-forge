@@ -103,7 +103,7 @@ export function exportJsonHash(atlas) {
 
     const meta = {
       app: "sprite-atlas-forge",
-      version: "1.0.0",
+      version: "1.1.0",
       image: page.imageFile,
       format: "RGBA8888",
       size: { w: page.width, h: page.height },
@@ -156,7 +156,7 @@ export function exportPhaser3(atlas) {
     textures,
     meta: {
       app: "sprite-atlas-forge",
-      version: "1.0.0",
+      version: "1.1.0",
       smartupdate: `sprite-atlas-forge:${atlas.name}`
     }
   };
@@ -199,7 +199,7 @@ export function exportUnity(atlas) {
 
   const unityJson = {
     generator: "sprite-atlas-forge",
-    version: "1.0.0",
+    version: "1.1.0",
     atlasName: atlas.name,
     pages
   };
@@ -432,7 +432,7 @@ export function exportManifest(atlas) {
 
   const manifest = {
     generator: "sprite-atlas-forge",
-    version: "1.0.0",
+    version: "1.1.0",
     name: atlas.name,
     generatedAt: atlas.generatedAt,
     options: atlas.options,

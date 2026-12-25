@@ -9,6 +9,16 @@ Zero-dependency 2D game sprite sheet & texture atlas packer for Node.js 20+.
 
 A free, open-source, scriptable alternative to TexturePacker with a pure-Node PNG codec, transparent border auto-trimming, MaxRects bin-packing, edge-pixel extrusion, multi-page overflow, 6 game-engine exporters, and a zero-CDN local Atlas & Animation Studio.
 
+![Terminal demo of sprite-atlas-forge](docs/demo.svg)
+
+Run it without cloning or installing (Node.js 20 or newer):
+
+```bash
+npx github:AI-GrandFather/sprite-atlas-forge demo
+```
+
+[What changed in the latest version](CHANGELOG.md)
+
 ## Why sprite-atlas-forge?
 
 - **Zero external dependencies**: Uses only Node.js built-ins (`node:zlib`, `node:http`, `node:fs`). No native C++ addons, no `sharp`, no `canvas`, no paid license keys.
