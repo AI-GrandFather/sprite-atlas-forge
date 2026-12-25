@@ -40,5 +40,8 @@
     "type": "git",
     "url": "https://github.com/AI-GrandFather/sprite-atlas-forge.git"
   },
-  "homepage": "https://github.com/AI-GrandFather/sprite-atlas-forge#readme"
+  "homepage": "https://github.com/AI-GrandFather/sprite-atlas-forge#readme",
+  "bugs": {
+    "url": "https://github.com/AI-GrandFather/sprite-atlas-forge/issues"
+  }
 }
